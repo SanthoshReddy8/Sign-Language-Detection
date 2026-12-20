@@ -1,0 +1,18 @@
+{
+  "actions": [
+    "HELLO",
+    "THANK_YOU",
+    "YES",
+    "NO",
+    "HELP",
+    "PLEASE",
+    "SORRY",
+    "STOP",
+    "HOW",
+    "ARE",
+    "YOU"
+  ],
+  "sequence_length": 30,
+  "sample_fps": 15,
+  "num_features": 63
+}

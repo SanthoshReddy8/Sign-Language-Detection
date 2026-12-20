@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env
+.env.*
+!.env.example
+
+/dataset/
+/old_recordings_*/
+/models/hand_landmarker.task
+/models/*.part

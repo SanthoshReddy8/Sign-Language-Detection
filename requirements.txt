@@ -1,0 +1,6 @@
+mediapipe==1.3.0
+opencv-contrib-python==5.1.0.95
+tensorflow==2.22.0
+keras==3.16.0
+numpy==2.5.5
+scikit-learn==1.9.1
